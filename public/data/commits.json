@@ -1,5 +1,11 @@
 [
   {
+    "hash": "4ce50c5",
+    "date": "2026-12-01T05:33:49+08:00",
+    "message": "chore(filelist): 刷新详情页「资源列表」数据",
+    "url": "https://github.com/xi7ang/v-devmini-space/commit/4ce50c558e12576e19e631369d4fd271e2cdc891"
+  },
+  {
     "hash": "6ad8631",
     "date": "2026-11-30T05:34:03+08:00",
     "message": "chore(filelist): 刷新详情页「资源列表」数据",
@@ -172,11 +178,5 @@
     "date": "2026-10-28T05:32:54+08:00",
     "message": "chore(filelist): 刷新详情页「资源列表」数据",
     "url": "https://github.com/xi7ang/v-devmini-space/commit/dfe7c40d5de449ad3f0edd867889c40355d27937"
-  },
-  {
-    "hash": "c79227e",
-    "date": "2026-10-27T05:31:59+08:00",
-    "message": "chore(filelist): 刷新详情页「资源列表」数据",
-    "url": "https://github.com/xi7ang/v-devmini-space/commit/c79227e16f352120efa217a4ce74e209a8ba0aa1"
   }
 ]
