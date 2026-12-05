@@ -1,5 +1,11 @@
 [
   {
+    "hash": "62c4be8",
+    "date": "2026-12-06T05:32:37+08:00",
+    "message": "chore(filelist): 刷新详情页「资源列表」数据",
+    "url": "https://github.com/xi7ang/v-devmini-space/commit/62c4be8a46a94d1a971c829ba58bad1649d2d060"
+  },
+  {
     "hash": "40ed7d1",
     "date": "2026-12-03T05:33:50+08:00",
     "message": "chore(filelist): 刷新详情页「资源列表」数据",
@@ -172,11 +178,5 @@
     "date": "2026-10-31T21:13:58+08:00",
     "message": "data: 新增 秘书镇2；更新 不想睡的星期五/你好星期六/梦想改造家 至10.30期",
     "url": "https://github.com/xi7ang/v-devmini-space/commit/864f9d9ff3b175e62d5a3b1b186d81fe14871d7d"
-  },
-  {
-    "hash": "7575cb5",
-    "date": "2026-10-29T05:35:55+08:00",
-    "message": "chore(filelist): 刷新详情页「资源列表」数据",
-    "url": "https://github.com/xi7ang/v-devmini-space/commit/7575cb5cc9c771083ef6a24167e630829acdac75"
   }
 ]
